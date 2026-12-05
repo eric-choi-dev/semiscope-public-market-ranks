@@ -1,54 +1,51 @@
 {
-  "state": "retained-price-source-behind",
-  "checkedAt": "2026-12-04T22:44:32.507Z",
-  "asOf": "2026-12-03",
-  "version": "v16",
-  "sha256": "792bb365afe60b4701e5be3b108fcf56633f5ab5a0d8a25953b4bffaa992bba9",
+  "state": "published",
+  "checkedAt": "2026-12-05T16:26:52.422Z",
+  "asOf": "2026-12-04",
+  "version": "v17",
+  "sha256": "8da30b4e6dd123d874e97832f0d51e2add0c6fc9b9d0d3ecb08a8ff7533f706a",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
-    "listed": 13281,
-    "eligible": 5291,
+    "listed": 13270,
+    "eligible": 5290,
     "byHorizon": {
       "126": {
-        "scored": 3853,
-        "atLeast80": 77,
+        "scored": 3856,
+        "atLeast80": 95,
         "excluded": {
-          "unsupported_structure": 7990,
-          "no_source": 8,
-          "not_current": 56,
-          "short_history": 787,
+          "unsupported_structure": 7980,
+          "no_source": 10,
+          "not_current": 59,
+          "short_history": 784,
           "invalid_history": 0,
-          "uncertain_action": 477,
-          "halted": 110,
+          "uncertain_action": 474,
+          "halted": 107,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
-        "scored": 3853,
-        "atLeast80": 77,
+        "scored": 3856,
+        "atLeast80": 95,
         "excluded": {
-          "unsupported_structure": 7990,
-          "no_source": 8,
-          "not_current": 56,
-          "short_history": 787,
+          "unsupported_structure": 7980,
+          "no_source": 10,
+          "not_current": 59,
+          "short_history": 784,
           "invalid_history": 0,
-          "uncertain_action": 477,
-          "halted": 110,
+          "uncertain_action": 474,
+          "halted": 107,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "oa8ctf6p4idoqs2pikf8e74a8h0vpcch",
-  "observedDirectoryDate": "2026-12-04",
-  "availablePriceDate": "2026-12-03",
-  "availablePriceCommit": "oa8ctf6p4idoqs2pikf8e74a8h0vpcch",
+  "sourceCommit": "qftpjv2qmktqihimmgh92eitu8hilafu",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "91e360f91e65dde58adba45579965767ae6a9e471c890b9606b7593a398309bf"
+  "directorySha256": "31945db58b2f2c806dba2ee3b0e7ca9154a0cd58705c0cdb3153502e297327a1"
 }
