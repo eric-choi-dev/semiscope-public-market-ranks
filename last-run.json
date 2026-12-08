@@ -1,54 +1,51 @@
 {
-  "state": "retained-price-source-behind",
-  "checkedAt": "2026-12-08T04:37:57.287Z",
-  "asOf": "2026-12-04",
-  "version": "v17",
-  "sha256": "8da30b4e6dd123d874e97832f0d51e2add0c6fc9b9d0d3ecb08a8ff7533f706a",
+  "state": "published",
+  "checkedAt": "2026-12-08T19:36:47.518Z",
+  "asOf": "2026-12-07",
+  "version": "v18",
+  "sha256": "ea1971cf1b752253c719e79736db263c697caa24039e9554dc549b57e50e0b36",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
-    "listed": 13270,
-    "eligible": 5290,
+    "listed": 13271,
+    "eligible": 5289,
     "byHorizon": {
       "126": {
         "scored": 3856,
-        "atLeast80": 95,
+        "atLeast80": 119,
         "excluded": {
-          "unsupported_structure": 7980,
-          "no_source": 10,
-          "not_current": 59,
-          "short_history": 784,
+          "unsupported_structure": 7982,
+          "no_source": 6,
+          "not_current": 53,
+          "short_history": 793,
           "invalid_history": 0,
-          "uncertain_action": 474,
-          "halted": 107,
+          "uncertain_action": 473,
+          "halted": 108,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
         "scored": 3856,
-        "atLeast80": 95,
+        "atLeast80": 119,
         "excluded": {
-          "unsupported_structure": 7980,
-          "no_source": 10,
-          "not_current": 59,
-          "short_history": 784,
+          "unsupported_structure": 7982,
+          "no_source": 6,
+          "not_current": 53,
+          "short_history": 793,
           "invalid_history": 0,
-          "uncertain_action": 474,
-          "halted": 107,
+          "uncertain_action": 473,
+          "halted": 108,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "qftpjv2qmktqihimmgh92eitu8hilafu",
-  "observedDirectoryDate": "2026-12-07",
-  "availablePriceDate": "2026-12-04",
-  "availablePriceCommit": "nt2anqhssk5t5u2k3f7t7rm1hdrqds3e",
+  "sourceCommit": "uv54fkkl6t5eco673tuh714bda5ar5kc",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "31945db58b2f2c806dba2ee3b0e7ca9154a0cd58705c0cdb3153502e297327a1"
+  "directorySha256": "265e275c4b5200d5c3d93a935d4869e40bfc1d3b665000afcd12bbfef6dbe921"
 }
