@@ -1,54 +1,51 @@
 {
-  "state": "retained-price-source-behind",
-  "checkedAt": "2026-12-12T00:34:21.149Z",
-  "asOf": "2026-12-10",
-  "version": "v21",
-  "sha256": "4a1e1c55005854206f5a5cf975f78caabce7ed0cf2966429bdd6567766889cf0",
+  "state": "published",
+  "checkedAt": "2026-12-12T07:52:52.547Z",
+  "asOf": "2026-12-11",
+  "version": "v22",
+  "sha256": "d045d97c8dde6c3574c2c2eef2510ad9ebba1f8982be45398a65d805e02b5f49",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
-    "listed": 13290,
+    "listed": 13292,
     "eligible": 5288,
     "byHorizon": {
       "126": {
-        "scored": 3850,
-        "atLeast80": 117,
+        "scored": 3848,
+        "atLeast80": 121,
         "excluded": {
-          "unsupported_structure": 8002,
+          "unsupported_structure": 8004,
           "no_source": 11,
           "not_current": 54,
-          "short_history": 791,
+          "short_history": 788,
           "invalid_history": 0,
-          "uncertain_action": 474,
-          "halted": 108,
+          "uncertain_action": 477,
+          "halted": 110,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
-        "scored": 3850,
-        "atLeast80": 117,
+        "scored": 3848,
+        "atLeast80": 121,
         "excluded": {
-          "unsupported_structure": 8002,
+          "unsupported_structure": 8004,
           "no_source": 11,
           "not_current": 54,
-          "short_history": 791,
+          "short_history": 788,
           "invalid_history": 0,
-          "uncertain_action": 474,
-          "halted": 108,
+          "uncertain_action": 477,
+          "halted": 110,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "vu3q8i6do9e58lu552qtb8tg2gb6l28g",
-  "observedDirectoryDate": "2026-12-11",
-  "availablePriceDate": "2026-12-10",
-  "availablePriceCommit": "vu3q8i6do9e58lu552qtb8tg2gb6l28g",
+  "sourceCommit": "n6eakroctnlb54dn32h13fiuc9cmeqnq",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "99c4c6ed5bb7620d032704b5001fb42b8d0c24991e45b74edbe782482bcf6127"
+  "directorySha256": "d7070a61537df25f7910ccce77cfdaf5bea34305f6a34053faa7d2bc2be3d169"
 }
