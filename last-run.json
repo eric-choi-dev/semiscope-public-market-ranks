@@ -1,6 +1,6 @@
 {
-  "state": "published",
-  "checkedAt": "2026-12-15T12:13:57.170Z",
+  "state": "retained-price-source-behind",
+  "checkedAt": "2026-12-16T02:59:07.880Z",
   "asOf": "2026-12-14",
   "version": "v23",
   "sha256": "0926aaad4f42b8bdb5e408e8dae5768b5b32b8e050897aa8f86a2dbc1f4a0f8c",
@@ -41,6 +41,9 @@
     }
   },
   "sourceCommit": "r027ltu0knvp5rv5v984j61vg5mapjk2",
+  "observedDirectoryDate": "2026-12-15",
+  "availablePriceDate": "2026-12-14",
+  "availablePriceCommit": "r027ltu0knvp5rv5v984j61vg5mapjk2",
   "horizons": [
     126,
     252
