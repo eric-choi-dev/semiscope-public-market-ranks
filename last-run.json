@@ -1,51 +1,51 @@
 {
   "state": "published",
-  "checkedAt": "2026-12-18T13:59:15.489Z",
-  "asOf": "2026-12-17",
-  "version": "v26",
-  "sha256": "a033994ba7131e30de7f7f6c0f1f32dc63f895fddda31da12c690ead385c51e1",
+  "checkedAt": "2026-12-19T13:18:56.356Z",
+  "asOf": "2026-12-18",
+  "version": "v27",
+  "sha256": "56b30b27315821fc7abc0311ac5dc221be668212b15d262b279e799d76f19858",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
-    "listed": 13281,
-    "eligible": 5286,
+    "listed": 13274,
+    "eligible": 5284,
     "byHorizon": {
       "126": {
-        "scored": 3850,
-        "atLeast80": 119,
+        "scored": 3853,
+        "atLeast80": 105,
         "excluded": {
-          "unsupported_structure": 7995,
-          "no_source": 8,
-          "not_current": 45,
-          "short_history": 795,
+          "unsupported_structure": 7990,
+          "no_source": 9,
+          "not_current": 53,
+          "short_history": 781,
           "invalid_history": 0,
-          "uncertain_action": 473,
-          "halted": 115,
+          "uncertain_action": 475,
+          "halted": 113,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
-        "scored": 3850,
-        "atLeast80": 119,
+        "scored": 3853,
+        "atLeast80": 105,
         "excluded": {
-          "unsupported_structure": 7995,
-          "no_source": 8,
-          "not_current": 45,
-          "short_history": 795,
+          "unsupported_structure": 7990,
+          "no_source": 9,
+          "not_current": 53,
+          "short_history": 781,
           "invalid_history": 0,
-          "uncertain_action": 473,
-          "halted": 115,
+          "uncertain_action": 475,
+          "halted": 113,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "1ak5e0m74ks3vkfr5o6384e180jhbs1c",
+  "sourceCommit": "5h0a85mbbsm259qe72sio7qsndhfm8fa",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "4ff160707e800cbec3b306b023e20bd1b280da5f7ad42b8d33214869e9bf9c95"
+  "directorySha256": "4d0d14a4b999f31dc7ff53e54b796de0e1ecb7a8da353797932f47bbe2831192"
 }
