@@ -1,54 +1,51 @@
 {
-  "state": "retained-price-source-behind",
-  "checkedAt": "2026-12-21T22:44:51.639Z",
-  "asOf": "2026-12-18",
-  "version": "v27",
-  "sha256": "56b30b27315821fc7abc0311ac5dc221be668212b15d262b279e799d76f19858",
+  "state": "published",
+  "checkedAt": "2026-12-22T15:04:08.649Z",
+  "asOf": "2026-12-21",
+  "version": "v28",
+  "sha256": "dcbf756ea12987fc1924dfe0dd0300f3ee26fb35b633aaf82625d8836fc74656",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
-    "listed": 13274,
-    "eligible": 5284,
+    "listed": 13272,
+    "eligible": 5283,
     "byHorizon": {
       "126": {
-        "scored": 3853,
-        "atLeast80": 105,
+        "scored": 3849,
+        "atLeast80": 107,
         "excluded": {
-          "unsupported_structure": 7990,
-          "no_source": 9,
-          "not_current": 53,
-          "short_history": 781,
+          "unsupported_structure": 7989,
+          "no_source": 2,
+          "not_current": 26,
+          "short_history": 807,
           "invalid_history": 0,
-          "uncertain_action": 475,
-          "halted": 113,
+          "uncertain_action": 474,
+          "halted": 125,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
-        "scored": 3853,
-        "atLeast80": 105,
+        "scored": 3849,
+        "atLeast80": 107,
         "excluded": {
-          "unsupported_structure": 7990,
-          "no_source": 9,
-          "not_current": 53,
-          "short_history": 781,
+          "unsupported_structure": 7989,
+          "no_source": 2,
+          "not_current": 26,
+          "short_history": 807,
           "invalid_history": 0,
-          "uncertain_action": 475,
-          "halted": 113,
+          "uncertain_action": 474,
+          "halted": 125,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "5h0a85mbbsm259qe72sio7qsndhfm8fa",
-  "observedDirectoryDate": "2026-12-21",
-  "availablePriceDate": "2026-12-18",
-  "availablePriceCommit": "pc3p58tjr677k7dt49p27i00dnkuot9i",
+  "sourceCommit": "ce7d26jcfd8t37o9tvkklh0kafcshgq0",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "4d0d14a4b999f31dc7ff53e54b796de0e1ecb7a8da353797932f47bbe2831192"
+  "directorySha256": "babb2f0135b23527a883553b08379f13166b4dee88c104ab86b20f56b4e9e7aa"
 }
