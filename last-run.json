@@ -1,9 +1,9 @@
 {
-  "state": "retained-price-source-behind",
-  "checkedAt": "2026-12-31T21:32:04.086Z",
-  "asOf": "2026-12-30",
-  "version": "v34",
-  "sha256": "9a033ce407f45305fabe1ba6acf1b107f6bd7ed05ea703ad5c0aef79ae13ddfc",
+  "state": "published",
+  "checkedAt": "2027-01-01T15:54:06.273Z",
+  "asOf": "2026-12-31",
+  "version": "v35",
+  "sha256": "cb527bb50fc6b14f28478412e3e02f13c5b05eea4f1a77e11444b362d8a2e05b",
   "buildVersion": "rank-market-7.0",
   "modelVersion": "long-entry-index-5.0",
   "coverage": {
@@ -11,44 +11,41 @@
     "eligible": 5279,
     "byHorizon": {
       "126": {
-        "scored": 3839,
+        "scored": 3841,
         "atLeast80": 100,
         "excluded": {
           "unsupported_structure": 7978,
           "no_source": 11,
-          "not_current": 61,
+          "not_current": 60,
           "short_history": 783,
           "invalid_history": 0,
-          "uncertain_action": 478,
-          "halted": 107,
+          "uncertain_action": 476,
+          "halted": 108,
           "inactive_or_discontinuous": 0
         }
       },
       "252": {
-        "scored": 3839,
+        "scored": 3841,
         "atLeast80": 100,
         "excluded": {
           "unsupported_structure": 7978,
           "no_source": 11,
-          "not_current": 61,
+          "not_current": 60,
           "short_history": 783,
           "invalid_history": 0,
-          "uncertain_action": 478,
-          "halted": 107,
+          "uncertain_action": 476,
+          "halted": 108,
           "inactive_or_discontinuous": 0
         }
       }
     }
   },
-  "sourceCommit": "coa4qsbemqkp2bhcmgoukf85k1nm171c",
-  "observedDirectoryDate": "2026-12-31",
-  "availablePriceDate": "2026-12-30",
-  "availablePriceCommit": "coa4qsbemqkp2bhcmgoukf85k1nm171c",
+  "sourceCommit": "ardog1b33u0dtmmec39b75kh0c53n8ej",
   "horizons": [
     126,
     252
   ],
   "modelSourceSha256": "061daf1f0688a66086c564fe4a88a0cbc3042bfea96ed3dba113b47e00672c05",
   "minimumSessions": 504,
-  "directorySha256": "9d9884c9f29206cc9bb073ccfbbde916d4b549ac8f9a9ba2b9cc222f844d4ff9"
+  "directorySha256": "1ec34739ee36f2a07e181e1a607534e719993f30e61ac647be57b56ccbbeda26"
 }
